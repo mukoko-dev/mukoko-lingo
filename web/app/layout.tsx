@@ -19,7 +19,7 @@ export default function RootLayout({
         <footer className="border-t border-[var(--border)] py-4 text-center text-xs text-[var(--muted-foreground)]">
           <p>mukoko lingo v0.0.1</p>
           <p className="mt-0.5">
-            <a href="https://nyuchi.com" className="hover:underline">
+            <a href="https://www.nyuchi.com" className="hover:underline">
               nyuchi africa
             </a>
           </p>

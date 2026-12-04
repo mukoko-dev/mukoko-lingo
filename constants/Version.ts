@@ -5,4 +5,4 @@
 export const APP_VERSION = '0.5.2'
 export const APP_NAME = 'mukoko lingo'
 export const COMPANY_NAME = 'nyuchi africa'
-export const COMPANY_URL = 'https://nyuchi.com'
+export const COMPANY_URL = 'https://www.nyuchi.com'
