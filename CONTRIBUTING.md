@@ -1,6 +1,6 @@
 # Contributing to Mukoko Lingo
 
-Thank you for your interest in contributing to Mukoko Lingo! This project is part of the [Mukoko ecosystem](https://mukoko.com) by [Nyuchi Africa](https://nyuchi.com).
+Thank you for your interest in contributing to Mukoko Lingo! This project is part of the [Mukoko ecosystem](https://mukoko.com) by [Nyuchi Africa](https://www.nyuchi.com).
 
 ## Getting Started
 

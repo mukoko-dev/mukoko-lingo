@@ -12,7 +12,7 @@
 
 **Version:** 0.5.0 | **Live:** [lingo.mukoko.com](https://lingo.mukoko.com) |
 **Console:** [lingo.mukoko.com/console](https://lingo.mukoko.com/console) |
-**Parent company:** [Nyuchi Africa](https://nyuchi.com)
+**Parent company:** [Nyuchi Africa](https://www.nyuchi.com)
 
 ---
 

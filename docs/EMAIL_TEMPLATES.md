@@ -94,7 +94,7 @@ clients still do not do flexbox or `<style>` blocks reliably.
               If you did not request this, you can safely ignore this email.
             </p>
             <p style="margin: 0; font-size: 12px; color: #8C8B87;">
-              Mukoko Lingo · a <a href="https://nyuchi.com" style="color: #0047AB; text-decoration: none;">Nyuchi Africa</a> product
+              Mukoko Lingo · a <a href="https://www.nyuchi.com" style="color: #0047AB; text-decoration: none;">Nyuchi Africa</a> product
             </p>
           </td>
         </tr>

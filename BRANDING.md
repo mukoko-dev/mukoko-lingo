@@ -120,7 +120,7 @@ the phrase itself.
   use.
 - **Web app** — the Tailwind config in `web/tailwind.config.ts` carries the same
   values. Change both or neither.
-- **Parent brand** — Nyuchi Africa, [nyuchi.com](https://nyuchi.com). Mukoko
+- **Parent brand** — Nyuchi Africa, [nyuchi.com](https://www.nyuchi.com). Mukoko
   Lingo's footer credits it; the product does not borrow its palette.
 
 ## Don't
