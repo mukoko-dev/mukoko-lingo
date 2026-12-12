@@ -11,7 +11,7 @@
  * - SECONDARY: Tanzanite #4B0082 / #B388FF (depth, creativity)
  * - ACCENT: Gold #5D4037 / #FFD740 (achievement, warmth)
  *
- * Dark Theme: Default Charcoal (#0A0A0A base, #141414 surface)
+ * Dark Theme: Default Charcoal (#0E0D0C base, #141414 surface)
  * Light Theme: Warm Cream (#FAF9F5 base, #FFFFFF surface)
  */
 
@@ -98,7 +98,7 @@ export const Colors = {
   // Background colors (Mukoko brand)
   background: {
     light: "#FAF9F5", // Warm Cream
-    dark: "#0A0A0A", // Charcoal base (NOT Slate)
+    dark: "#0E0D0C", // Charcoal base (NOT Slate)
     surface: "#F3F2EE", // Surface Dim
     elevated: "#1E1E1E", // Dark elevated surface
     card: {
