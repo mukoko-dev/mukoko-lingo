@@ -23,20 +23,20 @@
   }
 
   .dark {
-    --background: #0E0D0C;
+    --background: #0e0d0c;
     --foreground: #f5f5f4;
     --card: #141414;
     --card-foreground: #f5f5f4;
     --primary: #00b0ff;
-    --primary-foreground: #0E0D0C;
+    --primary-foreground: #050504;
     --secondary: #b388ff;
-    --secondary-foreground: #0E0D0C;
+    --secondary-foreground: #050504;
     --muted: #1e1e1e;
     --muted-foreground: #6b6b66;
     --accent: #ffd740;
-    --accent-foreground: #0E0D0C;
+    --accent-foreground: #050504;
     --destructive: #f2b8b5;
-    --destructive-foreground: #0E0D0C;
+    --destructive-foreground: #050504;
     --border: #2a2a28;
     --ring: #00b0ff;
   }
