@@ -14,6 +14,10 @@ released before then are not renumbered.
 
 ## [Unreleased]
 
+### Security — patched transitive audit advisories in the root lockfile (2026-12-21)
+
+- **`package.json` / `package-lock.json`:** npm overrides now pin `cross-spawn` to 7.1.2, `tar` to 8.1.10, `ws` 7.x to 7.5.16 and `ws` 8.x to 8.23.4. The MongoDB driver moves to 7.10.1. These were the high and critical advisories that made the org `audit` check fail on Dependabot PRs that only touched the lockfile.
+
 ### Changed — staging wording removed (2026-11-28)
 
 The release workflow comments, AGENTS.md and CONTRIBUTING.md no longer describe a `staging` branch; the repo is trunk-based. No behaviour changes.
