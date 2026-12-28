@@ -70,7 +70,7 @@ const config: Config = {
           50: "#fdf2eb",
           100: "#fae3d4",
           200: "#f0c9ab",
-          300: "#D4A574",
+          300: "#E1B07E",
           400: "#c48f5e",
           500: "#b07948",
           600: "#8c5f38",
@@ -93,7 +93,7 @@ const config: Config = {
         },
         // ── Semantic ──────────────────────────────────────
         cream: "#FAF9F5",
-        charcoal: "#0A0A0A",
+        charcoal: "#0E0D0C",
         surface: { light: "#F3F2EE", dark: "#1E1E1E" },
         card: { light: "#FFFFFF", dark: "#141414" },
       },
